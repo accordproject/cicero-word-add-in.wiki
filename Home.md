@@ -1,1 +1,34 @@
-Welcome to the cicero-word-add-in wiki!
+<div align="center">
+	<a href="https://www.accordproject.org/">
+		<img src="https://github.com/accordproject/techdocs/blob/master/assets/APLogo.png" alt="Accord Project Logo" width="600" />
+	</a>
+</div>
+
+---
+
+# What
+
+**Accord Project Cicero Word Add-In** is a project that attempts to provide users with tools to utilize Accord Project technology in Microsoft Word.
+
+# Why
+
+In progress...
+
+# Development
+### [Blog](https://github.com/accordproject/cicero-word-add-in/wiki/Blog)
+### Design
+- [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions)
+- [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid)
+- [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap)
+- [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding)
+- [Wireframing](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Workshop:-Wireframing)
+
+# Help
+
+- [FAQ](https://github.com/accordproject/cicero-word-add-in/wiki/FAQ-&-Troubleshooting)
+- [Reporting Issues](https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md#issue)
+
+
+# Resources
+
+- [Accord Project Documentation](https://docs.accordproject.org/)
