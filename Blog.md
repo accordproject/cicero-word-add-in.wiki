@@ -14,6 +14,8 @@
 
 [Week 2](https://github.com/accordproject/cicero-word-add-in/wiki/June:-Week-2)
 
+[Week 3](https://github.com/accordproject/cicero-word-add-in/wiki/June:-Week-3)
+
 # July
 
 # August
