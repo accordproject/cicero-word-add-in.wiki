@@ -1,0 +1,5 @@
+- Fix editing variables on the web version of MS Word. [#11](https://github.com/accordproject/cicero-word-add-in/pull/11)
+- Look for a way to store the contract variable values in the document so that:
+  - we can parse and stay consistent with the template
+  - attach event listener when the document is re-opened
+- Use the latest production build instead of the beta version of MS Word API. [12713b8](https://github.com/accordproject/cicero-word-add-in/commit/12713b8e90eed453cb6f07bf37a00c3b2491d7f4)
