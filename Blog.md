@@ -20,4 +20,6 @@
 
 # July
 
+[Week 1](https://github.com/accordproject/cicero-word-add-in/wiki/July:-Week-1)
+
 # August
