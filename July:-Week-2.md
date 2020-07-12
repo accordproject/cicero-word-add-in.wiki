@@ -1,0 +1,3 @@
+- Initialize writing utilities to transform CiceroMark <-> OOXML.
+  - Map the CiceroMark classes to OOXML nodes.
+- Highlight the variables instead of making them bold. [#13](https://github.com/accordproject/cicero-word-add-in/pull/13)
