@@ -1,0 +1,3 @@
+- Troubleshoot parsing errors in `markdown-docx`.
+- Find a workaround for [OfficeDev/office-js#1284](https://github.com/OfficeDev/office-js/issues/1284) as it was inserting an extra line break at the start.
+- Change styles of the heading and used Word defined presets to render the heading.
