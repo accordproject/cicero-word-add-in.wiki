@@ -22,6 +22,7 @@ In progress...
 - [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap)
 - [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding)
 - [Wireframing](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Workshop:-Wireframing)
+- [Mockups](https://github.com/accordproject/cicero-word-add-in/wiki/Mockups)
 
 # Help
 
