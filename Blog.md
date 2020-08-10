@@ -31,3 +31,5 @@
 # August
 
 [Week 1](https://github.com/accordproject/cicero-word-add-in/wiki/August:-Week-1)
+
+[Week 2](https://github.com/accordproject/cicero-word-add-in/wiki/August:-Week-2)
