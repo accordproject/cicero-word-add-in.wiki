@@ -8,6 +8,8 @@
 
 # May
 
+[Design Thinking Workshops](https://github.com/accordproject/cicero-word-add-in/wiki#design)
+
 # June
 
 [Week 1](https://github.com/accordproject/cicero-word-add-in/wiki/June:-Week-1)
