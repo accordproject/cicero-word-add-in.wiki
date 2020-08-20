@@ -12,10 +12,14 @@
 
 # Why
 
-In progress...
+This project was created to help the _non-technical_ users to interact with Accord Project's templates and draft smart contracts as seamlessly as possible.
+
+[Link to the presentation](https://docs.google.com/presentation/d/1K4ZrvKl7BLUstR2BZWSZfebNrKRVX4sE1nQmnO7lsZs/edit?usp=sharing)
 
 # Development
+
 ### [Blog](https://github.com/accordproject/cicero-word-add-in/wiki/Blog)
+
 ### Design
 - [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions)
 - [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid)
