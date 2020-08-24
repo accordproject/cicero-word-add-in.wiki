@@ -12,7 +12,9 @@
 
 # Why
 
-This project was created to help the _non-technical_ users to interact with Accord Project's templates and draft smart contracts as seamlessly as possible.
+Prior to this project, the Accord Project ecosystem involved writing "code" for even drafting clauses or contracts from the smart contract templates which restricted such functionality to users who are familiar with coding environments. However, we needed to make this process as less technical as possible so that even the non-technical people have access to it. The reason being that this drafting process is mostly done by lawyers who aren't very technically sounds in terms of writing or executing code nor they are expected to be.
+
+Our solution for this problem relied on one very critical assumption - **Most lawyers use MS Word to draft contracts.** Considering, it to be true, we decided to integrate the Accord Project ecosystem with MS Word for which the best way was to create a Word plugin or more formally called as **Word Add-in**.
 
 [Link to the presentation](https://docs.google.com/presentation/d/1K4ZrvKl7BLUstR2BZWSZfebNrKRVX4sE1nQmnO7lsZs/edit?usp=sharing)
 
