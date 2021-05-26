@@ -41,3 +41,4 @@
 <h1 align="center"> GSOC 2021</h1>
 
 <h2>May</h2>
+[25 May 2021](https://github.com/accordproject/cicero-word-add-in/wiki/24-May-2021)
