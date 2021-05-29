@@ -43,3 +43,5 @@
 <h2>May</h2>
 
 [24 May 2021](https://github.com/accordproject/cicero-word-add-in/wiki/24-May-2021)
+
+[28 May 2021](https://github.com/accordproject/cicero-word-add-in/wiki/28-May-2021)
