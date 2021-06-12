@@ -1,0 +1,14 @@
+The following page contains the details of the issues created and pull requests made during the GSOC period 2021 for the project `CiceroMark<->OOXML`.
+
+The issues and pull requests are a result of discussions done in meeting and working on those discussions.
+
+## Issues
+* [Transfomers](https://github.com/accordproject/markdown-transform/issues/397): Add the transformers for CiceroMark<->OOXML.
+* [Testing Library-Mocha](https://github.com/accordproject/markdown-transform/issues/403): Change from `jest` to `mocha` in `markdown-docx`.
+* [Formatter](https://github.com/accordproject/markdown-transform/issues/405): Setup a formatter configuration consistent with the current ESlint configuration.
+
+## Pull Requests
+* [Basic Setup](https://github.com/accordproject/markdown-transform/pull/399): Class Definition and basic functions declaration.
+* [Text and Emphasis Transformers](https://github.com/accordproject/markdown-transform/pull/401): Add text and emphasis transformers(CiceroMark<->OOXML).
+* [Export Typo](https://github.com/accordproject/markdown-transform/pull/402): Require statement update.
+* [Heading Transformer](https://github.com/accordproject/markdown-transform/pull/404): Add heading transformer(CiceroMark<->OOXML).
