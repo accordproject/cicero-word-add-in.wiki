@@ -14,3 +14,6 @@ The issues and pull requests are a result of discussions done in meeting and wor
 * [Export Typo](https://github.com/accordproject/markdown-transform/pull/402): Require statement update.
 * [Heading Transformer](https://github.com/accordproject/markdown-transform/pull/404): Add heading transformer(CiceroMark<->OOXML).
 * [Mocha Testing](https://github.com/accordproject/markdown-transform/pull/406): Replace `jest` with `mocha` for testing in `markdown-docx`.
+* [Refactor Tests](https://github.com/accordproject/markdown-transform/pull/408): Refactor the tests in `markdown-docx`.
+* [Eslint Config Update](https://github.com/accordproject/markdown-transform/pull/409): Update the `ecmaVersion` to 2018.
+* [Variable Transformer](https://github.com/accordproject/markdown-transform/pull/410): Add variable transformer(CiceroMark->OOXML).
