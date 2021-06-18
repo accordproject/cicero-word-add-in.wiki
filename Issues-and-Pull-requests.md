@@ -17,3 +17,6 @@ The issues and pull requests are a result of discussions done in meeting and wor
 * [Refactor Tests](https://github.com/accordproject/markdown-transform/pull/408): Refactor the tests in `markdown-docx`.
 * [Eslint Config Update](https://github.com/accordproject/markdown-transform/pull/409): Update the `ecmaVersion` to 2018.
 * [Variable Transformer](https://github.com/accordproject/markdown-transform/pull/410): Add variable transformer(CiceroMark<->OOXML).
+* [Counter-Api Variables](https://github.com/accordproject/markdown-transform/pull/411): Return counter containing frequency pf variables in CiceroMark JSON.
+* [Remove Argument `ooxml`](https://github.com/accordproject/markdown-transform/pull/412): Remove Argument `ooxml` in `toOOXML()`
+* [Softbreak Transformer](https://github.com/accordproject/markdown-transform/pull/413): Add softbreak transformer(CiceroMark<->OOXML)
