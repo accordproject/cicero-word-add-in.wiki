@@ -67,3 +67,5 @@
 [5 July 2021](https://github.com/accordproject/cicero-word-add-in/wiki/5-July-2021)
 
 [8 July 2021](https://github.com/accordproject/cicero-word-add-in/wiki/8-July-2021)
+
+[12-16 July 2021](https://github.com/accordproject/cicero-word-add-in/wiki/12-16-July-2021)
