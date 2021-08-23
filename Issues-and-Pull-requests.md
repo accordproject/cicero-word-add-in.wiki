@@ -38,4 +38,4 @@ The issues and pull requests are a result of discussions done in meeting and wor
 * [Link Transformer](https://github.com/accordproject/markdown-transform/pull/436): CiceroMark<->OOXML transformer for `link` node.
 * [Optional Transfomer](https://github.com/accordproject/markdown-transform/pull/441): Add transformation logic for `optional` nodes.
 * [Conditional Transformer](https://github.com/accordproject/markdown-transform/pull/453): Transformation logic CiceroMark<->OOXML for `conditional` nodes.
-* [Formula Transformer](https://github.com/accordproject/markdown-transform/pull/454): Transforms `formula` nodes from CiceroMark<->OOXML. (Currenly open as of August 22, 23:10 IST)
+* [Formula Transformer](https://github.com/accordproject/markdown-transform/pull/454): Transforms `formula` nodes from CiceroMark<->OOXML.
